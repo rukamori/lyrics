@@ -24,7 +24,6 @@
 - [ ] kugou
 - [ ] lrclib
 - [ ] simpmusic
-- [ ] paxsenix
 - [ ] betterlyrics
 - [ ] unison
 - [ ] Other: <!-- specify -->
